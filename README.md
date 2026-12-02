@@ -1,32 +1,30 @@
-<h1 align="center">Hi 👋, I'm Andre Refosco</h1>
-<h3 align="center">I am passionate about Data Science, Machine Learning, AI, Innovation, Project Management and the Digital Revolution.</h3>
+# Olá, sou André Refosco 👋
 
-- 🌱 I’m currently learning **Python, Machine Learning, Deep Learning, AI, Computer Vision and all related to Data**
+**IA aplicada a negócios | Análise de dados e BI | SQL, Python e Power BI**
 
-- 👨‍💻 All of my projects are available at [https://github.com/arefosco/data_science](https://github.com/arefosco/data_science)
+Transformo dados operacionais em decisão: extraio e analiso dados de negócio com SQL e Python, entrego painéis de BI e construo ferramentas com LLMs (busca, agentes e automações) que resolvem problemas reais de empresas. Venho de gestão de projetos e métodos ágeis (CSM®).
 
-- 📝 I regularly write articles on [https://medium.com/@arefosco](https://medium.com/@arefosco)
+## Casos em destaque
 
-- 💬 Ask me about **Python, SQL, Google Data Studio, Power BI, Excel.**
+- **[Normas RAG](https://github.com/arefosco/normas-rag):** busca por item em normas técnicas (SQLite FTS5 + MCP) para agentes de IA citarem normas com precisão. 280 documentos, ~32 mil trechos indexados.
+- **[NF Analytics](https://github.com/arefosco/data_science/blob/master/cases/nf-analytics/README.md):** pipeline de notas fiscais até um painel de faturamento, concentração de receita e clientes para reativar (case com dados fictícios).
+- **[Uniform Insights](https://github.com/arefosco/uniform-trends-insights):** app de tendências para uniformes, planejado em 5 fases e 21 sprints e executado com agente de IA, com quadro planejado × executado.
+- **[Pokémon TCG Price Analyzer](https://github.com/arefosco/pokemon-tcg-price-analyzer):** arbitragem de preços entre TCGplayer, Cardmarket e o mercado brasileiro.
+- **[Airbnb Milão](https://github.com/arefosco/airbnb_data_analysis_milan):** análise exploratória de preços de hospedagem.
+- **[Panorama COVID-19 no Brasil](https://github.com/arefosco/panorama-covid-19-brasil):** análise de dados públicos da pandemia.
 
-- 📫 How to reach me **arefosco@gmail.com**
+➡️ Portfólio completo: **[data_science](https://github.com/arefosco/data_science)**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/andrerefosco/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/andrerefosco/" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/andrerefosco/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/andrerefosco/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/andrerefosco/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/andrerefosco/" height="30" width="40" /></a>
-<a href="https://medium.com/@arefosco" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@arefosco" height="30" width="40" /></a>
-</p>
+## Stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+**Dados:** SQL (SQLite, DuckDB, PostgreSQL) · Python (pandas, scikit-learn)  
+**BI:** Power BI · painéis web  
+**IA:** LLMs · RAG e busca textual · agentes · MCP
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=arefosco&show_icons=true&locale=en&layout=compact" alt="arefosco" /></p>
+## Contato
 
+[LinkedIn](https://www.linkedin.com/in/andrerefosco/) · [arefosco@gmail.com](mailto:arefosco@gmail.com)
 
+---
 
-<!---
-arefosco/arefosco is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<sub>🇺🇸 Applied AI for business · Data analysis & BI · SQL, Python, Power BI. See the [English portfolio](https://github.com/arefosco/data_science/blob/master/README.en.md).</sub>
