@@ -6,6 +6,7 @@ Transformo dados operacionais em decisão: extraio e analiso dados de negócio c
 
 ## Casos em destaque
 
+- **[Varejo Olist: SQL + Power BI](https://github.com/arefosco/varejo-sql-powerbi):** PostgreSQL em Docker, esquema estrela e 10 consultas (CTEs, window functions, cohort) sobre 100 mil pedidos: atraso de 4+ dias derruba a nota para 2,1 e só 3% dos clientes voltam a comprar.
 - **[Time de agentes BIM](https://github.com/arefosco/bim-ai-agents):** 9 agentes de IA (Claude Code + MCP) para projetos de engenharia BIM, com case piloto de uma residência em Toledo-PR do briefing ao anteprojeto: portões P0–P6, modelo IFC, pranchas e [modelo 3D interativo](https://arefosco.github.io/bim-ai-agents/).
 - **[Normas RAG](https://github.com/arefosco/normas-rag):** busca por item em normas técnicas (SQLite FTS5 + MCP) para agentes de IA citarem normas com precisão. 280 documentos, ~32 mil trechos indexados.
 - **[NF Analytics](https://github.com/arefosco/data_science/blob/master/cases/nf-analytics/README.md):** pipeline de notas fiscais até um painel de faturamento, concentração de receita e clientes para reativar (case com dados fictícios).
