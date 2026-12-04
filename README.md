@@ -10,6 +10,7 @@ Transformo dados operacionais em decisão: extraio e analiso dados de negócio c
 - **[Normas RAG](https://github.com/arefosco/normas-rag):** busca por item em normas técnicas (SQLite FTS5 + MCP) para agentes de IA citarem normas com precisão. 280 documentos, ~32 mil trechos indexados.
 - **[NF Analytics](https://github.com/arefosco/data_science/blob/master/cases/nf-analytics/README.md):** pipeline de notas fiscais até um painel de faturamento, concentração de receita e clientes para reativar (case com dados fictícios).
 - **[Uniform Insights](https://github.com/arefosco/uniform-trends-insights):** app de tendências para uniformes, planejado em 5 fases e 21 sprints e executado com agente de IA, com quadro planejado × executado.
+- **[Desmatamento em Terra Indígena](https://github.com/arefosco/data_science/blob/master/cases/desmatamento-terra-indigena/README.md):** visão computacional com imagens de satélite (Earth Engine, NDVI, OpenCV) para monitorar perda de vegetação.
 - **[Pokémon TCG Price Analyzer](https://github.com/arefosco/pokemon-tcg-price-analyzer):** arbitragem de preços entre TCGplayer, Cardmarket e o mercado brasileiro.
 - **[Airbnb Milão](https://github.com/arefosco/airbnb_data_analysis_milan):** análise exploratória de preços de hospedagem.
 - **[Panorama COVID-19 no Brasil](https://github.com/arefosco/panorama-covid-19-brasil):** análise de dados públicos da pandemia.
@@ -20,7 +21,7 @@ Transformo dados operacionais em decisão: extraio e analiso dados de negócio c
 
 **Dados:** SQL (SQLite, DuckDB, PostgreSQL) · Python (pandas, scikit-learn)  
 **BI:** Power BI · painéis web  
-**IA:** LLMs · RAG e busca textual · agentes · MCP
+**IA:** LLMs · RAG e busca textual · agentes · MCP · visão computacional
 
 ## Contato
 
