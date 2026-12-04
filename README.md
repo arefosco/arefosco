@@ -6,6 +6,7 @@ Transformo dados operacionais em decisão: extraio e analiso dados de negócio c
 
 ## Casos em destaque
 
+- **[Time de agentes BIM](https://github.com/arefosco/bim-ai-agents):** 9 agentes de IA (Claude Code + MCP) para projetos de engenharia BIM, com case piloto de uma residência em Toledo-PR do briefing ao anteprojeto: portões P0–P6, modelo IFC, pranchas e [modelo 3D interativo](https://arefosco.github.io/bim-ai-agents/).
 - **[Normas RAG](https://github.com/arefosco/normas-rag):** busca por item em normas técnicas (SQLite FTS5 + MCP) para agentes de IA citarem normas com precisão. 280 documentos, ~32 mil trechos indexados.
 - **[NF Analytics](https://github.com/arefosco/data_science/blob/master/cases/nf-analytics/README.md):** pipeline de notas fiscais até um painel de faturamento, concentração de receita e clientes para reativar (case com dados fictícios).
 - **[Uniform Insights](https://github.com/arefosco/uniform-trends-insights):** app de tendências para uniformes, planejado em 5 fases e 21 sprints e executado com agente de IA, com quadro planejado × executado.
