@@ -1,6 +1,6 @@
 # Olá, sou André Refosco 👋
 
-**IA aplicada a negócios | Análise de dados e BI | SQL, Python e Power BI**
+**Ciência de dados e IA aplicada a negócios | SQL, Python e Machine Learning | LLMs, agentes e RAG | Dashboards (Looker Studio, Power BI)**
 
 Transformo dados operacionais em decisão: extraio e analiso dados de negócio com SQL e Python, entrego painéis de BI e construo ferramentas com LLMs (busca, agentes e automações) que resolvem problemas reais de empresas. Venho de gestão de projetos e métodos ágeis (CSM®).
 
@@ -21,7 +21,7 @@ Transformo dados operacionais em decisão: extraio e analiso dados de negócio c
 ## Stack
 
 **Dados:** SQL (SQLite, DuckDB, PostgreSQL) · Python (pandas, scikit-learn)  
-**BI:** Power BI · painéis web  
+**BI:** Looker Studio · Power BI · painéis web  
 **IA:** LLMs · RAG e busca textual · agentes · MCP · visão computacional
 
 ## Contato
@@ -30,4 +30,4 @@ Transformo dados operacionais em decisão: extraio e analiso dados de negócio c
 
 ---
 
-<sub>🇺🇸 Applied AI for business · Data analysis & BI · SQL, Python, Power BI. See the [English portfolio](https://github.com/arefosco/data_science/blob/master/README.en.md).</sub>
+<sub>🇺🇸 Data science & applied AI for business · SQL, Python, machine learning · LLMs, agents & RAG · Dashboards (Looker Studio, Power BI). See the [English portfolio](https://github.com/arefosco/data_science/blob/master/README.en.md).</sub>
